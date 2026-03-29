@@ -1,0 +1,516 @@
+/* UploadAsset.css */
+:root {
+    --primary-color: #8c52ff;
+    --dark-bg: #121628;
+    --card-bg: #1a1a1f;
+    --input-bg: #252730;
+    --text-color: #ffffff;
+    --text-secondary: #a0a0a0;
+    --border-color: #2a2a2a;
+    --error-color: #ff4d4d;
+    --success-color: #4caf50;
+  }
+  
+  .upload-container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+    color: var(--text-color);
+  }
+  
+  .upload-header {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  
+  .upload-header h1 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+  }
+  
+  .upload-header p {
+    color: var(--text-secondary);
+    font-size: 1.1rem;
+  }
+  
+  .upload-form {
+    background-color: var(--card-bg);
+    border-radius: 8px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+    padding: 30px;
+  }
+  
+  .form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin-bottom: 30px;
+  }
+  
+  .form-section {
+    margin-bottom: 30px;
+  }
+  
+  .form-section h2 {
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+    color: var(--primary-color);
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 10px;
+  }
+  
+  .form-group {
+    margin-bottom: 20px;
+  }
+  
+  .form-group label {
+    display: block;
+    font-size: 0.95rem;
+    margin-bottom: 8px;
+    color: var(--text-color);
+  }
+  
+  .required {
+    color: var(--primary-color);
+  }
+  
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    width: 100%;
+    padding: 12px 15px;
+    background-color: var(--input-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    color: var(--text-color);
+    font-size: 0.95rem;
+  }
+  
+  .form-group input:focus,
+  .form-group select:focus,
+  .form-group textarea:focus {
+    outline: none;
+    border-color: var(--primary-color);
+  }
+  
+  .form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+  }
+  
+  .full-width {
+    grid-column: span 2;
+  }
+  
+  /* Estilos para la subida de archivos */
+  .file-upload-container {
+    margin-top: 8px;
+  }
+  
+  .file-upload-box {
+    border: 2px dashed var(--border-color);
+    border-radius: 6px;
+    padding: 30px 20px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .file-upload-box:hover {
+    border-color: var(--primary-color);
+    background-color: rgba(140, 82, 255, 0.05);
+  }
+  
+  .upload-icon {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+  }
+  
+  .file-hint {
+    display: block;
+    margin-top: 8px;
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+  }
+  
+  /* Vista previa de imágenes */
+  .image-preview-container {
+    position: relative;
+    margin-bottom: 15px;
+  }
+  
+  .cover-preview {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 6px;
+  }
+  
+  .remove-image-btn, .remove-file-btn {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background-color: rgba(0, 0, 0, 0.7);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background-color 0.2s;
+  }
+  
+  .remove-image-btn:hover, .remove-file-btn:hover {
+    background-color: var(--error-color);
+  }
+  
+  .additional-images-preview {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 10px;
+    margin-top: 15px;
+  }
+  
+  .additional-image-item {
+    position: relative;
+    height: 120px;
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  
+  .additional-image-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  /* Estilo para archivo seleccionado */
+  .file-selected {
+    background-color: var(--input-bg);
+    padding: 15px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    position: relative;
+  }
+  
+  .file-icon {
+    font-size: 1.5rem;
+    color: var(--primary-color);
+    margin-right: 12px;
+  }
+  
+  .file-name {
+    font-size: 0.9rem;
+    color: var(--text-color);
+    max-width: 80%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  
+  /* Botones de acción */
+  .form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border-color);
+  }
+  
+  .cancel-btn, .submit-btn {
+    padding: 12px 25px;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.2s;
+    border: none;
+  }
+  
+  .cancel-btn {
+    background-color: transparent;
+    border: 1px solid var(--border-color);
+    color: var(--text-color);
+  }
+  
+  .cancel-btn:hover {
+    background-color: var(--input-bg);
+  }
+  
+  .submit-btn {
+    background-color: var(--primary-color);
+    color: white;
+    font-weight: 500;
+  }
+  
+  .submit-btn:hover {
+    background-color: #7440e0;
+  }
+
+  /* Agregar estos estilos a tu archivo UploadAsset.css */
+
+/* Estilos para el icono de imagen de portada */
+.cover-upload-box {
+  padding: 40px 20px;
+}
+
+.cover-icon {
+  font-size: 3.5rem !important; /* Icono más grande para la portada */
+  margin-bottom: 15px;
+}
+
+/* Estilos para el icono de imágenes adicionales */
+.additional-upload-box {
+  padding: 25px 20px;
+}
+
+.additional-icon {
+  font-size: 2.2rem;
+  margin-bottom: 12px;
+}
+
+/* Estilos para el botón de archivo de contenido */
+.content-upload-button {
+  background-color: #8c52ff;
+  color: white;
+  border-radius: 6px;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-weight: 500;
+  font-size: 1rem;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.content-upload-button:hover {
+  background-color: #7440e0;
+}
+
+.content-icon {
+  font-size: 1.4rem;
+}
+
+.content-hint {
+  display: block;
+  text-align: center;
+  margin-top: 8px;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+/* Ajustes para mantener consistencia en la vista */
+.form-section {
+  margin-bottom: 30px;
+}
+
+.form-section h2 {
+  display: none; /* Ocultamos los títulos de sección */
+}
+
+/* Mejoras visuales adicionales */
+.file-upload-box {
+  border: 2px dashed var(--border-color);
+  border-radius: 6px;
+  padding: 30px 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.file-upload-box:hover {
+  border-color: var(--primary-color);
+  background-color: rgba(140, 82, 255, 0.05);
+}
+
+.upload-icon {
+  font-size: 2.5rem;
+  color: var(--primary-color);
+  margin-bottom: 10px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+/* Estilos para el icono de imagen de portada */
+.cover-upload-box {
+  padding: 40px 20px;
+}
+
+.cover-icon {
+  font-size: 3.5rem !important; /* Icono más grande para la portada */
+  margin-bottom: 15px;
+}
+
+/* Estilos para el icono de imágenes adicionales */
+.additional-upload-box {
+  padding: 25px 20px;
+}
+
+.additional-icon {
+  font-size: 2.2rem;
+  margin-bottom: 12px;
+}
+
+/* Estilos para el botón de archivo de contenido */
+.content-upload-button {
+  background-color: #8c52ff;
+  color: white;
+  border-radius: 6px;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-weight: 500;
+  font-size: 1rem;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.content-upload-button:hover {
+  background-color: #7440e0;
+}
+
+.content-icon {
+  font-size: 1.4rem;
+}
+
+.content-hint {
+  display: block;
+  text-align: center;
+  margin-top: 8px;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+/* Ajustes para mantener consistencia en la vista */
+.form-section {
+  margin-bottom: 30px;
+}
+
+.form-section h2 {
+  display: none; /* Ocultamos los títulos de sección */
+}
+
+/* Estilos para las etiquetas */
+.tags-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+  padding: 8px 0;
+}
+
+.tag-item {
+  display: flex;
+  align-items: center;
+  background-color: rgba(140, 82, 255, 0.15);
+  border: 1px solid rgba(140, 82, 255, 0.3);
+  border-radius: 16px;
+  padding: 6px 12px;
+  transition: all 0.2s ease;
+}
+
+.tag-item:hover {
+  background-color: rgba(140, 82, 255, 0.25);
+}
+
+.tag-text {
+  font-size: 0.9rem;
+  color: #8c52ff;
+  margin-right: 6px;
+}
+
+.tag-remove-btn {
+  background: none;
+  border: none;
+  color: #8c52ff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  padding: 0;
+  opacity: 0.7;
+  transition: opacity 0.2s ease;
+}
+
+.tag-remove-btn:hover {
+  opacity: 1;
+}
+
+.tags-hint {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  margin-top: 6px;
+  text-align: right;
+}
+
+/* Mejoras visuales adicionales */
+.file-upload-box {
+  border: 2px dashed var(--border-color);
+  border-radius: 6px;
+  padding: 30px 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.file-upload-box:hover {
+  border-color: var(--primary-color);
+  background-color: rgba(140, 82, 255, 0.05);
+}
+
+.upload-icon {
+  font-size: 2.5rem;
+  color: var(--primary-color);
+  margin-bottom: 10px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+  
+  /* Responsive */
+  @media (max-width: 992px) {
+    .form-grid {
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+    
+    .full-width {
+      grid-column: span 1;
+    }
+  }
+  
+  @media (max-width: 576px) {
+    .form-actions {
+      flex-direction: column;
+    }
+    
+    .cancel-btn, .submit-btn {
+      width: 100%;
+    }
+  }

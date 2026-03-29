@@ -1,0 +1,251 @@
+/* Login.css */
+:root {
+    --primary-color: #8c52ff;
+    --dark-bg: #121628;
+    --card-bg: #1a1a1f;
+    --text-color: #ffffff;
+    --input-bg: #252730;
+    --input-text: #ffffff;
+  }
+  
+  /* Contenedor principal que ocupa toda la pantalla */
+  .app-container {
+    min-height: 100vh;
+    width: 100%;
+    background-color: var(--dark-bg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    padding-top: 70px; /* Espacio para el header fijo */
+  }
+  
+  .login-container {
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .login-box {
+    width: 100%;
+    max-width: 700px; 
+    background-color: var(--card-bg);
+    border-radius: 8px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+    padding: 40px; 
+  }
+  
+  
+  .login-header {
+    text-align: center;
+    margin-bottom: 30px;
+  }
+  
+  .login-header h1 {
+    color: var(--primary-color);
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 5px;
+  }
+  
+  .login-header p {
+    color: var(--text-color);
+    font-size: 1rem;
+  }
+  
+  .login-form .form-group {
+    margin-bottom: 20px;
+  }
+  
+  .login-form label {
+    display: block;
+    color: var(--text-color);
+    font-size: 0.9rem;
+    margin-bottom: 8px;
+  }
+  
+  .required {
+    color: var(--primary-color);
+  }
+  
+  .login-form input {
+    width: 100%;
+    padding: 12px 15px;
+    background-color: var(--input-bg);
+    border: none;
+    border-radius: 4px;
+    color: var(--input-text);
+    font-size: 1rem;
+  }
+  
+  .login-form input:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(140, 82, 255, 0.3);
+  }
+  
+  .forgot-password {
+    text-align: left;
+    margin-top: 8px;
+    color: var(--text-color);
+    font-size: 0.85rem;
+    cursor: pointer;
+  }
+  
+  .forgot-password:hover {
+    color: var(--primary-color);
+    text-decoration: underline;
+  }
+  
+  .btn-login-submit {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s;
+  }
+  
+  .btn-login-submit:hover {
+    background-color: #7440e0;
+  }
+  
+  .register-prompt {
+    text-align: center;
+    margin-top: 20px;
+    color: var(--text-color);
+    font-size: 0.9rem;
+  }
+  
+  .register-link {
+    color: var(--primary-color);
+    text-decoration: none;
+  }
+  
+  .register-link:hover {
+    text-decoration: underline;
+  }
+  
+  /* Asegura que la página use todo el ancho disponible para cualquier tamaño de pantalla */
+  html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow-x: hidden;
+  }
+  
+  /* Estilos específicos para pantallas más grandes */
+  @media (min-width: 1200px) {
+    .app-container {
+      padding: 40px;
+      padding-top: 100px;
+    }
+  }
+  
+  /* Estilos para pantallas medianas */
+  @media (max-width: 768px) {
+    .login-box {
+      padding: 25px;
+    }
+  }
+  
+  /* Estilos para pantallas pequeñas */
+  @media (max-width: 480px) {
+    .login-box {
+      padding: 20px;
+    }
+    
+    .login-header h1 {
+      font-size: 2rem;
+    }
+  }
+
+
+/* Modificar la clase expanded-container para hacerla más ancha */
+.expanded-container {
+  width: 100%;  /* Cambiado de 90% a 100% */
+  max-width: 1000px; /* Aumentado de 800px a 1000px */
+  margin: 0 auto;
+}
+
+/* Modificar la clase expanded-box para darle más espacio interno */
+.expanded-box {
+  width: 100%;
+  padding: 3rem;  /* Aumentado de 2.5rem a 3rem */
+  border-radius: 10px; /* Añadir bordes más redondeados */
+}
+
+/* Hacer los inputs más anchos y con mejor espaciado */
+.expanded-box input {
+  padding: 0.85rem 1.2rem;
+  font-size: 1.05rem;
+  width: 100%; /* Asegurar que usan todo el ancho disponible */
+}
+
+/* Hacer los labels más grandes y con mejor espaciado */
+.expanded-box label {
+  font-size: 1.15rem;
+  margin-bottom: 0.7rem;
+  display: block;
+}
+
+/* Hacer el botón más grande y prominente */
+.expanded-box .btn-login-submit {
+  padding: 1rem;
+  font-size: 1.2rem;
+  margin-top: 1.8rem;
+  width: 100%;
+}
+
+/* Añadir más espacio entre grupos de formulario */
+.expanded-box .form-group {
+  margin-bottom: 2rem;
+}
+
+/* Ajustar el layout para mantener responsividad */
+@media (max-width: 1200px) {
+  .expanded-container {
+    width: 95%;
+    max-width: 900px;
+  }
+}
+
+@media (max-width: 768px) {
+  .expanded-container {
+    width: 90%;
+  }
+  
+  .expanded-box {
+    padding: 2rem;
+  }
+}
+
+.terms-group {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* Espacio entre el checkbox y el texto */
+}
+
+.terms-group input[type="checkbox"] {
+  margin: 0;
+  width: 18px;
+  height: 18px;
+  accent-color: var(--primary-color); /* Color del check */
+}
+
+.terms-label {
+  color: var(--text-color);
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.app-container.login-page {
+  height: 100vh;
+  overflow: hidden;
+}
