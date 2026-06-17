@@ -115,7 +115,9 @@ BULL3D/
 <div align="center">
 
 [**Vanessa Covrig**](https://github.com/vancovx)
+
 [**Alejandro Villena**](https://github.com/AlexxCFH)
+
 [**Antonio Morales**](https://github.com/Anmorales0)
 
 ---
