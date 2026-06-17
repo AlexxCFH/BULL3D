@@ -1,4 +1,4 @@
-🎮 BULL3D - Plataforma de Gestión de Assets
+# 🎮 BULL3D - Plataforma de Gestión de Assets
 
 <div align="center">
   <img src="https://img.shields.io/badge/Stack-MERN-61DAFB?style=for-the-badge&logo=react&logoColor=white" alt="MERN Stack">
@@ -21,8 +21,7 @@
 
 📱 **Interfaz Moderna y Responsiva** - Diseñada con Material UI para una experiencia de usuario excepcional
 
-☁️ **Almacenamiento en la Nube** - Integración con Google Cloud.
-
+☁️ **Almacenamiento en la Nube** - Integración con Google Cloud
 
 ## 🛠️ Stack Tecnológico
 
@@ -40,7 +39,6 @@
 - **MongoDB** - Base de datos NoSQL orientada a documentos
 - **Mongoose** - ODM elegante para MongoDB y Node.js
 
-
 ## 🚀 Instalación y Configuración
 
 ### Prerrequisitos
@@ -50,47 +48,50 @@
 
 ### Pasos de Instalación
 
-1. **Clonar el repositorio**
-bash
+**1. Clonar el repositorio**
+```bash
 git clone https://github.com/vancovx/BULL3D.git
 cd BULL3D
+```
 
-
-2. **Instalar dependencias del backend**
-bash
+**2. Instalar dependencias del backend**
+```bash
 cd backend
 npm install
+```
 
-
-3. **Instalar dependencias del frontend**
-bash
+**3. Instalar dependencias del frontend**
+```bash
 cd ../frontend
 npm install
+```
 
+**4. Configurar variables de entorno**
 
-4. **Configurar variables de entorno**
-bash
-# En el directorio backend, crear .env
-NODE_ENV = production
-PORT = 5000
-MONGO_URI = tu_url_de_mongodb
-JWT_SECRET = tu_clave_secreta_jwt
-GOOGLE_DRIVE_CREDENTIALS = tus_claves_google_cloud
+En el directorio `backend`, crea un archivo `.env`:
+```env
+NODE_ENV=production
+PORT=5000
+MONGO_URI=tu_url_de_mongodb
+JWT_SECRET=tu_clave_secreta_jwt
+GOOGLE_DRIVE_CREDENTIALS=tus_claves_google_cloud
+```
 
-
-5. **Iniciar el servidor de desarrollo**
-bash
+**5. Iniciar el servidor de desarrollo**
+```bash
 # Terminal 1 - Backend
 cd backend
 npm run dev
-
+```
+```bash
 # Terminal 2 - Frontend
 cd frontend
 npm run dev
-
+```
 
 ## 📂 Estructura del Proyecto
 
+```
 BULL3D/
 ├── backend/
 │   ├── models/          # Modelos de datos (Mongoose)
@@ -107,22 +108,18 @@ BULL3D/
 │   │   └── utils/       # Utilidades
 │   └── public/          # Assets estáticos
 └── README.md
-
-
+```
 
 ## 👨‍👨‍👧 Equipo de Desarrollo
+
 <div align="center">
 
-
-[**Vanessa Covrig**](https://github.com/vancovx) 
-
-[**Alejandro Villena**](https://github.com/AlexxCFH)
-
+[**Vanessa Covrig**](https://github.com/vancovx) &nbsp;|&nbsp;
+[**Alejandro Villena**](https://github.com/AlexxCFH) &nbsp;|&nbsp;
 [**Antonio Morales**](https://github.com/Anmorales0)
-
 
 ---
 
-<div align="center">
-  <p>⭐ Si te gusta este proyecto, ¡no olvides darle una estrella! ⭐</p>
+<p>⭐ Si te gusta este proyecto, ¡no olvides darle una estrella! ⭐</p>
+
 </div>
